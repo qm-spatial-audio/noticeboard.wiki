@@ -1,0 +1,18 @@
+Some free resources from around the web for doing spatial audio:
+
++ [Jamoma](http://www.jamoma.org/) - C++ and Max/MSP general purpose audio and spatialisation toolset with common interfaces, requires custom installation depending on version of Max though. This library is required to use most of Tom's Max patches.
++ [NASA Slab](http://human-factors.arc.nasa.gov/slab/) - old but open source project for testing spatial auditory displays, requires registration to NASA open source archive.
++ [CICM Higher order ambisonics library](https://github.com/CICM/HoaLibrary-Light) - SuperCollider(under development), CSound, Pd, Faust, oFx, Max/MSP and C++ archive of useful ambisonics stuff, renders down to binaural well but computationally quite intensive. This library is required to use most of Tom's Max patches.
++ [Sound Field Synthesis Toolbox for MATLAB](https://github.com/sfstoolbox/sfs/) - [Python version exists aswell btw.](https://github.com/sfstoolbox/sfs-python) Sound Field Synthesis Toolbox (SFS) for Matlab/Octave gives you the possibility to play around with sound field synthesis methods like Wave Field Synthesis (WFS) or near-field compensated Higher Order Ambisonics (NFC-HOA). There are functions to simulate monochromatic sound fields for different secondary source (loudspeaker) setups, time snapshots of full band impulses emitted by the secondary source distributions, or even generate Binaural Room Scanning (BRS) stimuli sets in order to simulate WFS with the [SoundScape Renderer (SSR)](https://github.com/SoundScapeRenderer/ssr).
++ [MIAP](http://www.zacharyseldess.com/miap/) - Max/MSP objects, not really spatial audio per se but pretty cool. More spatial parameter space exploration, though binaural example is in the pack.
++ [Octogris](https://code.google.com/p/octogris/) - OSX DAW 8 channel spatialisation plugin
++ [Spatium](http://spatium.ruipenha.pt/) - Plugin (AU), Max/MSP, Standalones (OSX). Modular open source software tools for sound spatialization: renderers, interfaces, plugins, objects. Got some nice processing based physic interactions for spatial control.
++ [ambiX](https://www.matthiaskronlachner.com/?p=2015) - Ambisonics spatialisation Plugin compatible with Reaper, Ardour, MaxMSP, Bidule or as standalone applications with Jack. 
++ [HOA](http://www.mshparisnord.fr/hoalibrary/en/) - Higher Order Ambisonics (HOA) resources for [Pure Data](http://www.mshparisnord.fr/hoalibrary/en/downloads/puredata/) and [Max](http://www.mshparisnord.fr/hoalibrary/en/downloads/max/) from Paris Nord university. 
++ [ATK](http://www.ambisonictoolkit.net/wiki/tiki-index.php) - Ambisonic Toolkit for Reaper and SuperCollider.
++ [sonic architecture](http://www.sonicarchitecture.de/en/index_practice.html) - resources for ambisonics in Csound and blue environment from Jan Jacob Hofmann - see his 'practice' section.
++ [AmbDec](http://kokkinizita.linuxaudio.org/linuxaudio/downloads/ambdec-manual.pdf) - manual for 1st and 2nd order ambisonics on Fons Adriaensen [page](http://kokkinizita.linuxaudio.org/linuxaudio/)
++ [iannix](http://www.iannix.org/en/download-iannix/) - a graphical open source sequencer for digital art. It requires sound making software or hardware connected to the sequencer. The sequencer sends instructions (e.g.OSC) and allows to create 2D and 3D scores programming the behaviour of sliders and triggers.
++ [Zirkonium](http://zkm.de/en/institutes-research-centers/zkm-institute-for-music-and-acoustics/software/zirkonium) - tool from zkm to spatialise music.
++ [NPM](https://www.npmjs.com/package/ambisonics) - web audio classes for Ambisonic processing FOA and HOA.
++ [omnitone](https://github.com/GoogleChrome/omnitone) - spatial audio on the web - by google.
