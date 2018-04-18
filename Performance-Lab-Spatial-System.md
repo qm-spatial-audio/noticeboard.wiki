@@ -1,7 +1,7 @@
 **Schedule** 
 Complete by August 2018
 
-**Setup **
+**Setup**
 USB switch box or ethernet cable? 
 B format out of laptop
 How many channels can cables handle? 
