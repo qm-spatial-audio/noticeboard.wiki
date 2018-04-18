@@ -14,6 +14,6 @@ Web resonance audio library / songbird - Alessia
 
 **Conferences** over the summer? AVAR 2018; Kling Gut.. there is a page on here for conferences which we should populate! 
 
-Tutorial on binaural dummy head still wished for - solicit for interest when more people present. 
+****Tutorial on binaural dummy head**** still wished for - solicit for interest when more people present. 
 
 
