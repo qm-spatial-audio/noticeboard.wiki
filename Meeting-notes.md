@@ -1,3 +1,5 @@
+**18.08.04**
+
 **Visit** planned to Dr Lorenzo Picinali (Senior Lecturer in Audio Experience Design) at UCL in South Kensington, Friday  27 April. 
 
 **Performance lab setup** discussion (see separate page for ongoing devs) - need to push it forward! Once complete, one meeting will be dedicated to a tutorial/ exploration of the system. 
