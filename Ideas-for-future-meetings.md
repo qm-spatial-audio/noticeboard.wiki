@@ -1,7 +1,7 @@
 **Visits to UK places - universities**\
 York\
 Southampton, ISVR, Andreas Franck\
-Surrey, IoSR, Tony Myatt\ 
+Surrey, IoSR, Tony Myatt\
 Salford\
 SARC @Queens Uni, Belfast, Franszicka\
 
