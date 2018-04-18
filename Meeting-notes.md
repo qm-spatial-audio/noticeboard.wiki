@@ -1,4 +1,4 @@
-**18.08.04**
+## ### **18.08.04**
 
 **Visit** planned to Dr Lorenzo Picinali (Senior Lecturer in Audio Experience Design) at UCL in South Kensington, Friday  27 April. 
 
