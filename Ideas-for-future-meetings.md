@@ -9,7 +9,7 @@ SARC @Queens Uni, Belfast, Franszicka\
 Becky\
 Florian
 
-**Potential speakers - external**
+**Potential speakers - external**\
 Tom Slater (Call & Repsonse)\
 Rebecca Gregory-Clarke (Digital Catapult) - joint meeting with VR SIG\
 Thiago Jesus (People's Palace Projects)\
