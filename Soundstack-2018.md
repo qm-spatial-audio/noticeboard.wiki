@@ -1,7 +1,7 @@
-**Date**
-Looking like it will be part of Intersections so perhaps the Thurs before ie 27 Sept + one day overlap ie Fri 28 Sept (two days ideally)
+**Date**/
+Looking like it will be part of Intersections so perhaps the Thurs before ie 27 Sept + one day overlap ie Fri 28 Sept (two days ideally)/
 
-**Venue**
+**Venue**/
 Either distributed between Deptford (Call + Response gallery) and FADS (school of English & Drama at QM) or just FADS.
 
 **Theme ideas** 
