@@ -1,6 +1,17 @@
-## **18.08.04**
+## **16.05.18**
 
-**Visit** planned to Dr Lorenzo Picinali (Senior Lecturer in Audio Experience Design) at UCL in South Kensington, Friday  27 April. 
+**Visit** planned by Dr Lorenzo Picinali (Senior Lecturer in Audio Experience Design, Imperial) to QM for Thurs 24 May. Rishi is organising and would like to have content to show, and encourages people who are interested in potential collaborations or attended the visit to Imperial, to come along. 
+
+**Hardware/ software** Rishi has been busy installing the new Mac Pro (!!) in the control room. This includes a Nuendo upgrade, and instal of Spat and Iosono's Spatial Audio Workstation - both of which offer non-ambisonic options for content creation. 
+
+**Soundstack 2018** Discussed option of having this tie into Intersections 2018, in late Sept. This works better for people on APP, whose deadline is first week Sept. It will need hands on decks as no one person wants to get dumped on! But we can have it be whatever we want, which should be exciting. Tom, Caryl, Angela and Louise committed to making it happen. We'll ask others in due course. Tom wants to deliver a workshop, other ideas are for tutorials, workshops and performances. See Soundstack page for more. 
+
+**Call & Response workshop** It would be great to have this happen, but QM's speaker space will not be ready for some time. Discussed what we'd want to get out of it. Angela is maintaining discussions with the founders to have it happen, either as part of Soundstack or before. 
+
+
+## **18.04.18**
+
+**Visit** planned to Dr Lorenzo Picinali (Senior Lecturer in Audio Experience Design) at Imperial in South Kensington, Friday  27 April. 
 
 **Performance lab setup** discussion (see separate page for ongoing devs) - need to push it forward! Once complete, one meeting will be dedicated to a tutorial/ exploration of the system. 
 
