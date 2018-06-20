@@ -1,3 +1,13 @@
+## **20.06.18**
+
+**Tom Wilson from School of English & Drama** Introduced himself and the school, project with Rift Theatre Company on a 'Gesturally Ambisonic Environment' in Feb/ Mar this year in Waterloo. The project was funded based on how spatial audio could be controlled by audience using Vive controllers. Pat Healey and Martin Welton were the QM big wigs involved. But overall the audience didn't move the controllers and were not generally aware that the sound was controlled by them. Pipeline involved Unreal, OSC, Reaper, OSCillator plugin, Blue Ripple, QLab. FADS will have a 16 channel system by the end of summer, in addition to a 5.1 system already in place. 
+
+**Update on performance lab system** Money needs to be spent by the end of this month so hopefully soon the project will re-start. 
+
+**Albany** had a 48 channel system which Dave Moffat helped install and take out. Tom Slater from Call & Response was the live designer/mixer. Thinks using spatialisation plugins, def Reaper. We could arrange a joint gig or project with them. They will be installing and working with this system again (with Dave) in autumn, over 3 days. Aesthetic seemed to be more spatialising reverb tails etc. Percussion and rhythm was lower down, melody instruments were elevated. Provided definition. 
+
+**Soundstack 2018** Updated group (see Soundstack page for info) 
+
 ## **16.05.18**
 
 **Visit** planned by Dr Lorenzo Picinali (Senior Lecturer in Audio Experience Design, Imperial) to QM for Thurs 24 May. Rishi is organising and would like to have content to show, and encourages people who are interested in potential collaborations or attended the visit to Imperial, to come along. 
