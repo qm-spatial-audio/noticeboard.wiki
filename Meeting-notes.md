@@ -6,6 +6,8 @@
 
 **Albany** had a 48 channel system which Dave Moffat helped install and take out. Tom Slater from Call & Response was the live designer/mixer. Thinks using spatialisation plugins, def Reaper. We could arrange a joint gig or project with them. They will be installing and working with this system again (with Dave) in autumn, over 3 days. Aesthetic seemed to be more spatialising reverb tails etc. Percussion and rhythm was lower down, melody instruments were elevated. Provided definition. 
 
+![](http://davemoffat.com/wp/wp-content/uploads/2017/11/collage-2017-11-26.png)
+
 **Soundstack 2018** Updated group (see Soundstack page for info) 
 
 ## **16.05.18**
