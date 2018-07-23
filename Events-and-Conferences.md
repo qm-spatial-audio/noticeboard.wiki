@@ -6,7 +6,7 @@ IKO/OSIL Symposium & Summer School Sept. 10th - 14th 2018 Graz
 ANGELA IS ATTENDING
 
 The Tonmeistertagung a bit 'industry' but in Germany so probably high tech standards. If that's not stereotyping. It '..provide[s] an extensive overview and invite all audio experts from broadcasting to studios and from the theatre to film and television to talk about their experiences. This is the place for professional and friendly networking..'
-[https://tonmeistertagung.com/en/]
+[https://tonmeistertagung.com/en]
 
 
 # Past
